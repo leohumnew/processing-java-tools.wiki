@@ -12,4 +12,6 @@ The `loadSave` method attempts to load the settings from the save file. If the f
 The `saveSave` method saves the current settings to the save file. It takes a `PApplet` (the main Processing sketch) and a byte array (the data to save) as parameters.
 
 ## getSetting
-The `getSetting` method returns the value of a specific setting. It takes an integer as a parameter, which should correspond to one of the values in the `Setting` enum. In should therefore be called using this enum, for example `getSetting(SaveManager.Setting.FULLSCREEN)`. It returns the value of the setting as an integer.
+The `getSetting` method returns the value of a specific setting. It takes an integer as a parameter, which should correspond to one of the values in the `Setting` enum. It returns the value of the setting as an integer.
+> Example:  
+`getSetting(SaveManager.Setting.FULLSCREEN)`
